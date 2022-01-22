@@ -87,16 +87,16 @@
 # 1月19号：
 ## 体育+安防行业中的行为识别 
 ### Q：图和音怎么融合？张量大小一样嘛？
-### A：
+### A：融合方式为：视频特征和音频特征拼接到一起，需要使时序维度一致，例如[9000, 2048]维的视频特征和[9000, 640]维的音频特征，拼接到一起后得到特征为[9000, 2688]。
 
 ### Q：pptsm怎么部署？ 需要依赖框架？
-### A：
+### A：目前依赖于Paddle Inference进行部署，支持pytho端和c++端部署，具体参考模型使用文档 https://github.com/PaddlePaddle/PaddleVideo/blob/develop/docs/zh-CN/model_zoo/recognition/pp-tsm.md
 
 ### Q：声音特征会对识别有作用哇？感觉噪声很大
-### A：
+### A：有一定的提升作用，但作用有限，具体以实验结果为导向。
 
 ### Q：梅尔频谱是啥？
-### A：
+### A：语音信息的一种特征，具体可以参考 https://blog.csdn.net/mao_hui_fei/article/details/85165320， https://www.jianshu.com/p/c34c885e58e7
 
 ### Q：这个特征图需要多大的内存来放啊？
 ### A：
