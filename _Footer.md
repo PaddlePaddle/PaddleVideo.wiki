@@ -147,7 +147,7 @@
 ### A：
 
 ### Q：怎么部署到 window， C#
-### A：
+### A：Paddle Inference
 
 ### Q：有移动端比如tx2的部署工具吗
 ### A：
